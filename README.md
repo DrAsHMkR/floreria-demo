@@ -1,3 +1,3 @@
-# Demo de la App Florería
+# Magnolia Atelier Floral
 
-Versión de muestra, con nombre, precios y pedidos de ejemplo. Lo que se carga se borra al recargar la página.
+Web de la florería, en prueba. Este repositorio tiene solo la versión compilada.
